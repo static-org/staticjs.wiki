@@ -9,7 +9,7 @@ StaticJS is simple to setup. **Just drop the static.js file in the header of an 
         </head>
     </html>
 ## Usage
-Turn any html element into a template for a controller and use a combination of handlebar-like syntax and Static directives:
+Turn any html element into a template for a controller and use a combination of handlebar-like syntax and Static attributes:
 
     <div data-static-ctrl="test-cont">
         <form>
